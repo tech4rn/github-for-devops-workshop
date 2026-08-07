@@ -1,6 +1,8 @@
-git init
-git add
-git commit
+git init (initialize git repo)
+git add <flename> or . (to incude all files)
+git commit -m "Message"
 git status
 git restore
+git remote -v (to see the link to which we can fetch or push the code)
+git remote set-url origin https://<PAT>@github.com/tech4rn/github-for-devops-workshop.git
 

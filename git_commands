@@ -8,3 +8,5 @@ git remote set-url origin https://<PAT>@github.com/tech4rn/github-for-devops-wor
 git clone https://github.com/tech4rn/github-for-devops-workshop-forked.git
 git push origin master
 This is new addded line on Github
+git branch dev (creates new branch)
+git swithc dev (goes to new branch)
